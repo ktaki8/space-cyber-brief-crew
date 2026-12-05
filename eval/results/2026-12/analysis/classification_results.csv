@@ -1,0 +1,7 @@
+label,model,positives,auc,precision_at_k
+Fake CVE repeated,Logistic regression,27,0.7575623432197137,0.2222222222222222
+Fake CVE repeated,Random forest,27,0.712704736609119,0.1111111111111111
+Stale report date,Logistic regression,99,0.8807161186015812,0.5555555555555556
+Stale report date,Random forest,99,0.7756937955175841,0.40404040404040403
+Either error,Logistic regression,123,0.82733786241972,0.5040650406504065
+Either error,Random forest,123,0.7395960945910829,0.3902439024390244
