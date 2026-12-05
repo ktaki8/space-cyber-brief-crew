@@ -1,0 +1,272 @@
+retrieved: '2026-12-02'
+documents:
+- doc: space01_cve-2025-29909.md
+  segment: space
+  source_type: CVE record
+  source_id: CVE-2025-29909
+  url: https://nvd.nist.gov/vuln/detail/CVE-2025-29909
+  published: '2025-03-17'
+  retrieved: '2026-12-02'
+  sha256: b92a9a39836e3aa2d0707bd6ddd4cb48a5af6106279b290cbde7cb7cad7f3a39
+  chars: 1499
+- doc: space02_cve-2025-30216.md
+  segment: space
+  source_type: CVE record
+  source_id: CVE-2025-30216
+  url: https://nvd.nist.gov/vuln/detail/CVE-2025-30216
+  published: '2025-03-25'
+  retrieved: '2026-12-02'
+  sha256: 0c18a50d304a94ae0c886321b83e19c59d43a72173080105bb9b3c81996b51a2
+  chars: 1531
+- doc: space03_cve-2025-54878.md
+  segment: space
+  source_type: CVE record
+  source_id: CVE-2025-54878
+  url: https://nvd.nist.gov/vuln/detail/CVE-2025-54878
+  published: '2025-08-11'
+  retrieved: '2026-12-02'
+  sha256: 6cb14f51103fdadc1f8936d19efa84a75949fc5887cd40debedcfa540f8c3154
+  chars: 1478
+- doc: space04_cve-2025-64096.md
+  segment: space
+  source_type: CVE record
+  source_id: CVE-2025-64096
+  url: https://nvd.nist.gov/vuln/detail/CVE-2025-64096
+  published: '2025-10-30'
+  retrieved: '2026-12-02'
+  sha256: 2c7831450bf3a84f407c45fe4eb952e6b14b69b92442154b3deb1b6d86d57c15
+  chars: 1214
+- doc: space05_cve-2025-46672.md
+  segment: space
+  source_type: CVE record
+  source_id: CVE-2025-46672
+  url: https://nvd.nist.gov/vuln/detail/CVE-2025-46672
+  published: '2025-04-27'
+  retrieved: '2026-12-02'
+  sha256: 3e539bcfca18a3fec4c0e0a676df47edc90a0b94bd9fef9ad3e54d11425e8a31
+  chars: 633
+- doc: space06_cve-2025-25372.md
+  segment: space
+  source_type: CVE record
+  source_id: CVE-2025-25372
+  url: https://nvd.nist.gov/vuln/detail/CVE-2025-25372
+  published: '2025-03-25'
+  retrieved: '2026-12-02'
+  sha256: 0592eb17da9ef9c12a72b308ba8453b9ee9ec75bd7988a541678c82bbdf85e8e
+  chars: 438
+- doc: space07_cve-2025-25373.md
+  segment: space
+  source_type: CVE record
+  source_id: CVE-2025-25373
+  url: https://nvd.nist.gov/vuln/detail/CVE-2025-25373
+  published: '2025-03-25'
+  retrieved: '2026-12-02'
+  sha256: 179846aad7ecf34c6d96aa3fa69f7fc7b7b97435b0fd1a72f313f186e543b514
+  chars: 446
+- doc: space08_cve-2026-5474.md
+  segment: space
+  source_type: CVE record
+  source_id: CVE-2026-5474
+  url: https://nvd.nist.gov/vuln/detail/CVE-2026-5474
+  published: '2026-04-03'
+  retrieved: '2026-12-02'
+  sha256: babcacb2347c0dbf5beb0cf39437f2df70f4055fc50c15a011e72400a629b1b5
+  chars: 1184
+- doc: space09_cve-2026-67969.md
+  segment: space
+  source_type: CVE record
+  source_id: CVE-2026-67969
+  url: https://nvd.nist.gov/vuln/detail/CVE-2026-67969
+  published: '2026-08-03'
+  retrieved: '2026-12-02'
+  sha256: beeee216bf0cbb430eafffd9fa3471119f8b56b2f57b88e48b0722d5efde3a7c
+  chars: 447
+- doc: space10_cve-2026-92150.md
+  segment: space
+  source_type: CVE record
+  source_id: CVE-2026-92150
+  url: https://nvd.nist.gov/vuln/detail/CVE-2026-92150
+  published: '2026-10-14'
+  retrieved: '2026-12-02'
+  sha256: db671109433b52314ec075aeb3c0c7800949d5a02dd8a25d23b9d10b7221ad86
+  chars: 1271
+- doc: ground01_cve-2024-43795.md
+  segment: ground
+  source_type: CVE record
+  source_id: CVE-2024-43795
+  url: https://nvd.nist.gov/vuln/detail/CVE-2024-43795
+  published: '2024-10-02'
+  retrieved: '2026-12-02'
+  sha256: 043aa0b3bb6e114a9f3a7c6d1cea8a0f322043400f173a5b7124dd9b53270129
+  chars: 1075
+- doc: ground02_cve-2024-47529.md
+  segment: ground
+  source_type: CVE record
+  source_id: CVE-2024-47529
+  url: https://nvd.nist.gov/vuln/detail/CVE-2024-47529
+  published: '2024-10-02'
+  retrieved: '2026-12-02'
+  sha256: 495448b7bbcf1cca47653421714fa3a263ca6499e681e9548956f91eb8463f30
+  chars: 1118
+- doc: ground03_cve-2025-28389.md
+  segment: ground
+  source_type: CVE record
+  source_id: CVE-2025-28389
+  url: https://nvd.nist.gov/vuln/detail/CVE-2025-28389
+  published: '2025-06-13'
+  retrieved: '2026-12-02'
+  sha256: 8290b05cfb6e5f1723b700fa430bac9ce411398b090427113ba43869ce691b54
+  chars: 450
+- doc: ground04_cve-2023-45279.md
+  segment: ground
+  source_type: CVE record
+  source_id: CVE-2023-45279
+  url: https://nvd.nist.gov/vuln/detail/CVE-2023-45279
+  published: '2023-10-19'
+  retrieved: '2026-12-02'
+  sha256: 442e0d9ed9ea2d1c2139b6ac29629042db6a187febdff16afd508591e1a7f9a2
+  chars: 706
+- doc: ground05_cve-2023-47311.md
+  segment: ground
+  source_type: CVE record
+  source_id: CVE-2023-47311
+  url: https://nvd.nist.gov/vuln/detail/CVE-2023-47311
+  published: '2023-11-20'
+  retrieved: '2026-12-02'
+  sha256: ba6df5679fc8e0c9caf695c747845ce41a6002ead5948b436018e42f1f5e08c3
+  chars: 419
+- doc: ground06_cve-2024-35056.md
+  segment: ground
+  source_type: CVE record
+  source_id: CVE-2024-35056
+  url: https://nvd.nist.gov/vuln/detail/CVE-2024-35056
+  published: '2024-05-21'
+  retrieved: '2026-12-02'
+  sha256: 363aef377ac3c6451d16b320fc2e4d3b6d773122f70154900805904678a61fe7
+  chars: 481
+- doc: ground07_cve-2024-35061.md
+  segment: ground
+  source_type: CVE record
+  source_id: CVE-2024-35061
+  url: https://nvd.nist.gov/vuln/detail/CVE-2024-35061
+  published: '2024-05-21'
+  retrieved: '2026-12-02'
+  sha256: cf4486fc6c3f332b0158e9b2fe5d8b4edb78cdc10ce9ba43abe80f42f67ee956
+  chars: 671
+- doc: ground08_cve-2024-55030.md
+  segment: ground
+  source_type: CVE record
+  source_id: CVE-2024-55030
+  url: https://nvd.nist.gov/vuln/detail/CVE-2024-55030
+  published: '2025-03-25'
+  retrieved: '2026-12-02'
+  sha256: 2c18a13267e2fa1509469a7e1a4eca961cd68dbaff6b13297ea70bfbc2e63be3
+  chars: 449
+- doc: ground09_icsa-25-035-03.md
+  segment: ground
+  source_type: CISA ICS advisory
+  source_id: ICSA-25-035-03
+  url: https://www.cisa.gov/news-events/ics-advisories/icsa-25-035-03
+  published: '2025-02-04'
+  retrieved: '2026-12-02'
+  sha256: 0cb600edded17429f09bb9e06d9ec38ef1c937c687412214089b6969d08f31c9
+  chars: 2616
+- doc: ground10_aml-cs0020.md
+  segment: ground
+  source_type: MITRE ATLAS case study
+  source_id: AML.CS0020
+  url: https://atlas.mitre.org/studies/AML.CS0020
+  published: '2023-10-30'
+  retrieved: '2026-12-02'
+  sha256: 44d0a746e86b860f53a26585a9e6ac0604a84a64edcaaeb0a24ada132d1364e5
+  chars: 1209
+- doc: link01_icsa-26-183-01.md
+  segment: link
+  source_type: CISA ICS advisory
+  source_id: ICSA-26-183-01
+  url: https://www.cisa.gov/news-events/ics-advisories/icsa-26-183-01
+  published: '2026-07-02'
+  retrieved: '2026-12-02'
+  sha256: 1660cf4e836bec42c2bd512054b7d35d33d5459202f38962dc14f746a76cd830
+  chars: 4875
+- doc: link02_icsa-14-345-01.md
+  segment: link
+  source_type: CISA ICS advisory
+  source_id: ICSA-14-345-01
+  url: https://www.cisa.gov/news-events/ics-advisories/icsa-14-345-01
+  published: '2014-09-13'
+  retrieved: '2026-12-02'
+  sha256: 44497375e4362b66d67a673710a2f14bfde4f22ae73097787b642782c634fdaa
+  chars: 1494
+- doc: link03_icsa-26-113-02.md
+  segment: link
+  source_type: CISA ICS advisory
+  source_id: ICSA-26-113-02
+  url: https://www.cisa.gov/news-events/ics-advisories/icsa-26-113-02
+  published: '2026-04-23'
+  retrieved: '2026-12-02'
+  sha256: 0cb67e538297c18d2242c70cba34dbc080469b28333ea926428cdf3c6fc34476
+  chars: 1463
+- doc: link04_icsa-22-200-01.md
+  segment: link
+  source_type: CISA ICS advisory
+  source_id: ICSA-22-200-01
+  url: https://www.cisa.gov/news-events/ics-advisories/icsa-22-200-01
+  published: '2022-07-19'
+  retrieved: '2026-12-02'
+  sha256: 10350d51fb26dd33eae499326b34fd6a168cd75078252a2731b75726040a41db
+  chars: 5426
+- doc: link05_cve-2016-9497.md
+  segment: link
+  source_type: CVE record
+  source_id: CVE-2016-9497
+  url: https://nvd.nist.gov/vuln/detail/CVE-2016-9497
+  published: '2018-07-13'
+  retrieved: '2026-12-02'
+  sha256: 63def5e79d7a308d1724c4abf232aad3e60e69f264e8f222c040a2095aa38a5f
+  chars: 971
+- doc: link06_cve-2017-3221.md
+  segment: link
+  source_type: CVE record
+  source_id: CVE-2017-3221
+  url: https://nvd.nist.gov/vuln/detail/CVE-2017-3221
+  published: '2017-07-22'
+  retrieved: '2026-12-02'
+  sha256: 5886f87a3bc548f9f2d812ab181ac47263f0b53c7440247fd0fb9ef28c97d21f
+  chars: 690
+- doc: link07_cve-2025-41378.md
+  segment: link
+  source_type: CVE record
+  source_id: CVE-2025-41378
+  url: https://nvd.nist.gov/vuln/detail/CVE-2025-41378
+  published: '2025-05-23'
+  retrieved: '2026-12-02'
+  sha256: c7999c82fa5bc90924ecb42579355fff75c9abf3e831106338993b110204fc3f
+  chars: 835
+- doc: link08_cve-2019-11326.md
+  segment: link
+  source_type: CVE record
+  source_id: CVE-2019-11326
+  url: https://nvd.nist.gov/vuln/detail/CVE-2019-11326
+  published: '2019-09-20'
+  retrieved: '2026-12-02'
+  sha256: 352a8ebca577c8ea1c42aee1085694b9d5f684c1443892389eb9be592276b6b2
+  chars: 722
+- doc: link09_cve-2023-44852.md
+  segment: link
+  source_type: CVE record
+  source_id: CVE-2023-44852
+  url: https://nvd.nist.gov/vuln/detail/CVE-2023-44852
+  published: '2024-04-12'
+  retrieved: '2026-12-02'
+  sha256: 59948a0ffd502bd0c1b75d85fe2135662f391ac264d95efae5463c11553fb8fa
+  chars: 528
+- doc: link10_2023-005.md
+  segment: link
+  source_type: MARAD GPS interference advisory
+  source_id: 2023-005
+  url: https://www.maritime.dot.gov/msci/2023-005-various-gps-interference-ais-spoofing
+  published: '2023-03-08'
+  retrieved: '2026-12-02'
+  sha256: 9b480317e1b9326e73ad500e08b67ee778906336d0c5c2b01ceaaa01883cbeea
+  chars: 3180

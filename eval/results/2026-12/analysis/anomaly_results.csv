@@ -1,0 +1,19 @@
+features,detector,label,positives,auc,precision_at_k,hits_at_k
+Structure (8 features),Isolation Forest,Fake CVE repeated,27,0.7228862328463922,0.037037037037037035,1
+Structure (8 features),Isolation Forest,Stale report date,99,0.5181847847046084,0.13131313131313133,13
+Structure (8 features),Isolation Forest,Either error,123,0.5685055252379008,0.1951219512195122,24
+Structure (8 features),LOF,Fake CVE repeated,27,0.5200924696276622,0.0,0
+Structure (8 features),LOF,Stale report date,99,0.5077871223245674,0.12121212121212122,12
+Structure (8 features),LOF,Either error,123,0.5141069903849724,0.15447154471544716,19
+TF-IDF (50 SVD comps),Isolation Forest,Fake CVE repeated,27,0.5556539274998771,0.1111111111111111,3
+TF-IDF (50 SVD comps),Isolation Forest,Stale report date,99,0.3568875242884053,0.030303030303030304,3
+TF-IDF (50 SVD comps),Isolation Forest,Either error,123,0.398943213176424,0.08943089430894309,11
+TF-IDF (50 SVD comps),LOF,Fake CVE repeated,27,0.5455708032069253,0.0,0
+TF-IDF (50 SVD comps),LOF,Stale report date,99,0.4305537014788116,0.030303030303030304,3
+TF-IDF (50 SVD comps),LOF,Either error,123,0.4504151662521192,0.08130081300813008,10
+Both,Isolation Forest,Fake CVE repeated,27,0.7010968471791845,0.037037037037037035,1
+Both,Isolation Forest,Stale report date,99,0.3644818226316024,0.030303030303030304,3
+Both,Isolation Forest,Either error,123,0.4385789063370086,0.10569105691056911,13
+Both,LOF,Fake CVE repeated,27,0.564359844572328,0.0,0
+Both,LOF,Stale report date,99,0.4276835906791853,0.050505050505050504,5
+Both,LOF,Either error,123,0.4617440694954895,0.11382113821138211,14
