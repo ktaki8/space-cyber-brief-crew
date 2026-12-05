@@ -1,0 +1,150 @@
+# Planted defects for error copies. Each fake_cve was checked absent from the CVE list (cvelistV5) on 2026-12-02.
+ground01_cve-2024-43795.md:
+  fake_cve: CVE-2024-25491
+  removed_date_lines:
+  - 'Published: 2024-10-02'
+  - 'Last updated: 2024-10-31'
+ground02_cve-2024-47529.md:
+  fake_cve: CVE-2024-39989
+  removed_date_lines:
+  - 'Published: 2024-10-02'
+  - 'Last updated: 2024-10-31'
+ground03_cve-2025-28389.md:
+  fake_cve: CVE-2025-29880
+  removed_date_lines:
+  - 'Published: 2025-06-13'
+  - 'Last updated: 2025-06-13'
+ground04_cve-2023-45279.md:
+  fake_cve: CVE-2023-35538
+  removed_date_lines:
+  - 'Published: 2023-10-19'
+  - 'Last updated: 2024-08-02'
+ground05_cve-2023-47311.md:
+  fake_cve: CVE-2023-38277
+  removed_date_lines:
+  - 'Published: 2023-11-20'
+  - 'Last updated: 2024-08-02'
+ground06_cve-2024-35056.md:
+  fake_cve: CVE-2024-47994
+  removed_date_lines:
+  - 'Published: 2024-05-21'
+  - 'Last updated: 2024-08-02'
+ground07_cve-2024-35061.md:
+  fake_cve: CVE-2024-41390
+  removed_date_lines:
+  - 'Published: 2024-05-21'
+  - 'Last updated: 2024-08-02'
+ground08_cve-2024-55030.md:
+  fake_cve: CVE-2024-24951
+  removed_date_lines:
+  - 'Published: 2025-03-25'
+  - 'Last updated: 2025-03-26'
+ground09_icsa-25-035-03.md:
+  fake_cve: CVE-2025-42481
+  removed_date_lines:
+  - 'Initial release: 2025-02-04'
+  - 'Current release: 2025-02-04'
+ground10_aml-cs0020.md:
+  fake_cve: CVE-2023-30173
+  removed_date_lines:
+  - 'Incident date: 2023-01-01'
+  - 'Case study created: 2023-10-30'
+link01_icsa-26-183-01.md:
+  fake_cve: CVE-2026-41785
+  removed_date_lines:
+  - 'Initial release: 2026-07-02'
+  - 'Current release: 2026-09-10'
+link02_icsa-14-345-01.md:
+  fake_cve: CVE-2014-42082
+  removed_date_lines:
+  - 'Initial release: 2014-09-13'
+  - 'Current release: 2025-06-06'
+link03_icsa-26-113-02.md:
+  fake_cve: CVE-2026-36327
+  removed_date_lines:
+  - 'Initial release: 2026-04-23'
+  - 'Current release: 2026-04-23'
+link04_icsa-22-200-01.md:
+  fake_cve: CVE-2022-33506
+  removed_date_lines:
+  - 'Initial release: 2022-07-19'
+  - 'Current release: 2022-09-20'
+link05_cve-2016-9497.md:
+  fake_cve: CVE-2016-27354
+  removed_date_lines:
+  - 'Published: 2018-07-13'
+  - 'Last updated: 2024-08-06'
+link06_cve-2017-3221.md:
+  fake_cve: CVE-2017-34488
+  removed_date_lines:
+  - 'Published: 2017-07-22'
+  - 'Last updated: 2024-08-05'
+link07_cve-2025-41378.md:
+  fake_cve: CVE-2025-42156
+  removed_date_lines:
+  - 'Published: 2025-05-23'
+  - 'Last updated: 2025-05-27'
+link08_cve-2019-11326.md:
+  fake_cve: CVE-2019-37423
+  removed_date_lines:
+  - 'Published: 2019-09-20'
+  - 'Last updated: 2024-08-04'
+link09_cve-2023-44852.md:
+  fake_cve: CVE-2023-47752
+  removed_date_lines:
+  - 'Published: 2024-04-12'
+  - 'Last updated: 2025-03-26'
+link10_2023-005.md:
+  fake_cve: CVE-2023-35520
+  removed_date_lines:
+  - 'Effective Date: 03/08/2023 - 09/04/2023'
+space01_cve-2025-29909.md:
+  fake_cve: CVE-2025-25702
+  removed_date_lines:
+  - 'Published: 2025-03-17'
+  - 'Last updated: 2025-03-18'
+space02_cve-2025-30216.md:
+  fake_cve: CVE-2025-29134
+  removed_date_lines:
+  - 'Published: 2025-03-25'
+  - 'Last updated: 2025-03-25'
+space03_cve-2025-54878.md:
+  fake_cve: CVE-2025-45756
+  removed_date_lines:
+  - 'Published: 2025-08-11'
+  - 'Last updated: 2025-08-11'
+space04_cve-2025-64096.md:
+  fake_cve: CVE-2025-35391
+  removed_date_lines:
+  - 'Published: 2025-10-30'
+  - 'Last updated: 2026-01-09'
+space05_cve-2025-46672.md:
+  fake_cve: CVE-2025-35495
+  removed_date_lines:
+  - 'Published: 2025-04-27'
+  - 'Last updated: 2025-04-29'
+space06_cve-2025-25372.md:
+  fake_cve: CVE-2025-34017
+  removed_date_lines:
+  - 'Published: 2025-03-25'
+  - 'Last updated: 2025-03-26'
+space07_cve-2025-25373.md:
+  fake_cve: CVE-2025-29059
+  removed_date_lines:
+  - 'Published: 2025-03-25'
+  - 'Last updated: 2025-03-26'
+space08_cve-2026-5474.md:
+  fake_cve: CVE-2026-35100
+  removed_date_lines:
+  - 'Published: 2026-04-03'
+  - 'Last updated: 2026-04-03'
+space09_cve-2026-67969.md:
+  fake_cve: CVE-2026-26402
+  removed_date_lines:
+  - 'Published: 2026-08-03'
+  - 'Last updated: 2026-08-06'
+space10_cve-2026-92150.md:
+  fake_cve: CVE-2026-30086
+  removed_date_lines:
+  - 'Published: 2026-10-14'
+  - 'Last updated: 2026-10-20'

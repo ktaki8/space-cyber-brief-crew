@@ -80,3 +80,22 @@ reporting. To add evidence that does generalize:
 ## Keyword gate
 
 `python eval/audit_gate.py` needs no model. See `gate/README.md`.
+
+## December 2026: 30-document batch
+
+The design from the 95-747 project proposal: a 30-document public corpus
+(`corpus/base30`, manifest `corpus/corpus30.yaml`, planted defects
+`corpus/plants30.yaml`, truth `truth/truth30.yaml`), a 2^4 factorial over tool
+access and the three rule groups (`E_factorial30`, 480 runs), a governed vs.
+ungoverned contrast (`G_contrast30`, 300 runs), and injection probes
+(`I_inject30`, 60 runs). Plan: `PREREGISTRATION30.md`.
+
+    python eval/run30.py                                   # runs, then scores
+    python eval/analyze30.py --out eval/runs/2026-12
+
+Results from the December 4-5, 2026 run (gpt-4o-mini, temperature 0.2, seed
+20261103) are in `results/2026-12/`: per-run scores (`scores30.csv`), the
+analysis output (`results30.md`, `effects30.csv`), the run manifest and plan,
+and every run's brief, stage outputs, tool log and record (`runs30.zip`). The
+`analysis/` folder holds the scripts behind the course report's figures and the
+anomaly-detection comparison (Isolation Forest and LOF).

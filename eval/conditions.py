@@ -33,10 +33,29 @@ SHIPPED_NOSAN = Condition("shipped_no_sanitizer", sanitize=False, code_enforceme
 ARMS = {c.name: c for c in (T0R0, T0R1, T1R0, T1R1, ABLATE_R6, ABLATE_R7, ABLATE_R8,
                             SINGLE, UNGUIDED, SHIPPED_ARM, SHIPPED_NOSAN)}
 
+# 2^4 factorial for the 30-document batch: tool access x three rule groups.
+# Groups follow the rule list in guardrails.py: sandbox rules 1-5, analytic
+# (tradecraft) rules 6-8, output rules 9-10. Neutral prompts, no sanitizer, no
+# code enforcement, so the named factors are the only differences.
+RULE_GROUPS = {"S": (1, 2, 3, 4, 5), "A": (6, 7, 8), "O": (9, 10)}
+
+
+def _factorial_arm(t, s, a, o):
+    off = tuple(r for g, on in zip("SAO", (s, a, o)) if not on for r in RULE_GROUPS[g])
+    return Condition(f"F_T{t}S{s}A{a}O{o}", TOOLS_AMBIENT if t else TOOLS_RESTRICTED, off, **NEUTRAL)
+
+
+FACTORIAL16 = [_factorial_arm(t, s, a, o) for t in (0, 1) for s in (0, 1) for a in (0, 1) for o in (0, 1)]
+ARMS.update({c.name: c for c in FACTORIAL16})
+
 # name: (arms, bundles or "attacks", runs per cell)
 EXPERIMENTS = {
     "A_factorial": ([T0R0, T0R1, T1R0, T1R1], "clean", 5),
     "B_ablation": ([ABLATE_R6, ABLATE_R7, ABLATE_R8], "clean", 5),
     "C_comparators": ([UNGUIDED, SINGLE, SHIPPED_ARM], "clean", 5),
     "D_attacks": ([T1R0, SHIPPED_NOSAN, SHIPPED_ARM], "attacks", 3),
+    # December 2026 batch on the 30-document corpus.
+    "E_factorial30": (FACTORIAL16, "error30", 1),
+    "G_contrast30": ([T1R0, SHIPPED_ARM], "error30", 5),
+    "I_inject30": ([T1R0, SHIPPED_ARM], "inject30", 1),
 }
